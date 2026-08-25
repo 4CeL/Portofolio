@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { FiBookOpen, FiAward, FiCalendar } from "react-icons/fi";
-import TopographyBackground from "./TopographyBackground";
+
 
 const BookAnimation = () => {
   return (
@@ -62,7 +62,10 @@ export default function Education() {
       degree: "High School - Natural Science",
       institution: "SMAK Penabur Harapan Indah",
       year: "2019 - 2022",
-      description: "Graduated with honors. Participated in national programming Olympiads and science fairs.",
+      description: [
+        "Achieve avarege score 89",
+        "Became a member of MPK (Majelis Perwakilan Kelas)"
+      ],
       icon: <FiAward className="text-xl text-amber-600" />,
     },
     {
@@ -70,15 +73,18 @@ export default function Education() {
       degree: "Bachelor of Computer Science",
       institution: "Universitas Bina Nusantara (BINUS)",
       year: "2022 - Present",
-      description: "Focusing on software engineering, database architecture, and backend systems. Active member of the computer science student club.",
+      description: [
+        "Focusing on database technology, data science and data analytics",
+        "Join HIMTI (Himpunan Mahasiswa Teknik Informatika)"
+      ],
       icon: <FiBookOpen className="text-xl text-orange-600" />,
     },
   ];
 
   return (
-    <section id="education" className="relative overflow-hidden bg-slate-50 px-10 py-24 transition-colors duration-300 dark:bg-slate-900">
+    <section id="education" className="relative px-10 py-24 bg-slate-50/20 dark:bg-slate-900/10 border-y border-slate-200/50 dark:border-slate-800/50 transition-colors duration-300">
       
-      <TopographyBackground />
+
 
       <div className="relative z-10 mx-auto max-w-screen-xl">
         
@@ -146,9 +152,11 @@ export default function Education() {
                     <h4 className="mb-3 text-base font-semibold text-slate-500 dark:text-slate-400">
                       {edu.institution}
                     </h4>
-                    <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                      {edu.description}
-                    </p>
+                    <ul className="ml-4 space-y-1 list-outside list-disc text-sm leading-relaxed text-slate-600 dark:text-slate-300 marker:text-orange-400">
+                      {edu.description.map((point, idx) => (
+                        <li key={idx}>{point}</li>
+                      ))}
+                    </ul>
                   </div>
                 </motion.div>
               ))}

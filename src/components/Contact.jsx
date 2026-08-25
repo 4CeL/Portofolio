@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { FiMail, FiMapPin, FiPhone, FiSend, FiLinkedin } from "react-icons/fi";
-import TopographyBackground from "./TopographyBackground";
+
 
 export default function Contact() {
   const contactInfo = [
@@ -33,8 +33,8 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-white px-10 py-24 transition-colors duration-300 dark:bg-slate-950">
-      <TopographyBackground />
+    <section id="contact" className="relative px-10 py-24 transition-colors duration-300">
+
       <div className="relative z-10 mx-auto max-w-screen-xl">
         
         {/* Header */}
@@ -49,7 +49,7 @@ export default function Contact() {
             Get In <span className="bg-gradient-to-r from-amber-500 to-orange-600 bg-clip-text text-transparent">Touch</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-500 dark:text-slate-400">
-            Have a project in mind, a question, or just want to say hi? Feel free to reach out!
+            Feel free to reach me out through these channels  !
           </p>
         </motion.div>
 

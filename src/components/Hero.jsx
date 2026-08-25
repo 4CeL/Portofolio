@@ -5,15 +5,15 @@ import { motion } from "framer-motion";
 import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { FaReact, FaPython } from "react-icons/fa";
 import { SiFlask, SiMysql } from "react-icons/si";
-import TopographyBackground from "./TopographyBackground";
+
 
 export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[calc(100vh-80px)] w-full items-center justify-center overflow-hidden bg-white px-10 pb-40 pt-20 transition-colors duration-300 dark:bg-slate-950"
+      className="relative flex min-h-[calc(100vh-80px)] w-full items-center justify-center px-10 pb-40 pt-20 transition-colors duration-300"
     >
-      <TopographyBackground />
+
 
       <div className="relative z-10 mx-auto w-full max-w-screen-2xl grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
         {/* Left Content */}
@@ -101,16 +101,14 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.2 }}
         >
           <motion.div
-            className="absolute h-[520px] w-[520px] rounded-full bg-gradient-to-br from-orange-200 via-amber-200 to-yellow-100 blur-sm dark:from-orange-500/20 dark:via-amber-500/20 dark:to-yellow-500/10"
-            animate={{ scale: [1, 1.05, 1] }}
+            className="absolute h-[500px] w-[500px] rounded-full bg-gradient-to-br from-orange-400 to-amber-300 opacity-60 blur-[100px] dark:from-orange-600 dark:to-amber-500 dark:opacity-40"
+            animate={{ scale: [1, 1.1, 1] }}
             transition={{
               duration: 5,
               repeat: Infinity,
               ease: "easeInOut",
             }}
           />
-
-          <div className="absolute h-[390px] w-[390px] rounded-full bg-orange-300/50 dark:bg-orange-500/20" />
 
           <motion.div
             animate={{ y: [0, -12, 0] }}

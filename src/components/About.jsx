@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { FiCode, FiDatabase, FiServer } from "react-icons/fi";
-import TopographyBackground from "./TopographyBackground";
+
 
 export default function About() {
   const cards = [
@@ -24,8 +24,8 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="relative overflow-hidden bg-slate-50 py-24 px-10 transition-colors duration-300 dark:bg-slate-900">
-      <TopographyBackground />
+    <section id="about" className="relative py-24 px-10 bg-slate-50/20 dark:bg-slate-900/10 border-y border-slate-200/50 dark:border-slate-800/50 transition-colors duration-300">
+
       <div className="relative z-10 mx-auto max-w-screen-2xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
