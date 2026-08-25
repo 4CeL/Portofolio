@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import { FiDownload, FiMoon } from "react-icons/fi";
-import { outfit, poppins } from "@/app/fonts";
 
 const navLinks = [
   "Home",
@@ -45,18 +44,18 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className={`sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur-xl ${poppins.className}`}>
+    <nav className="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur-xl">
       <div className="relative flex items-center justify-between px-10 py-4">
 
         {/* Logo */}
         <a href="#home">
-          <span className="bg-gradient-to-r from-blue-600 to-violet-500 bg-clip-text text-4xl font-bold text-transparent">
+          <span className="bg-gradient-to-r from-orange-600 to-amber-500 bg-clip-text text-4xl font-bold text-transparent">
             SM
           </span>
         </a>
 
         {/* Menu Tengah */}
-        <div className={`absolute left-1/2 hidden -translate-x-1/2 items-center gap-10 md:flex ${poppins.className}`}>
+        <div className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-10 md:flex">
           {navLinks.map((item) => (
             <a
               key={item}
@@ -64,14 +63,14 @@ export default function Navbar() {
               onClick={() => setActiveSection(item)}
               className={`relative text-[17px] font-semibold transition ${
                 item === activeSection
-                  ? "text-blue-600"
-                  : "text-slate-700 hover:text-blue-600"
+                  ? "text-orange-600"
+                  : "text-slate-700 hover:text-orange-600"
               }`}
             >
               {item}
 
               {item === activeSection && (
-                <span className="absolute -bottom-3 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-blue-600" />
+                <span className="absolute -bottom-3 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-orange-600" />
               )}
             </a>
           ))}
@@ -82,8 +81,10 @@ export default function Navbar() {
           
 
           <a
-            href="/cv.pdf"
-            className="hidden items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:bg-blue-700 md:flex"
+            href="https://drive.google.com/file/d/12lsSs-Je3CGsZAnfLe3Dxg_HcSQbPLRa/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden items-center gap-2 rounded-xl bg-orange-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-700 md:flex"
           >
             <FiDownload size={16} />
             Download CV

@@ -1,11 +1,7 @@
-import { Outfit, Poppins } from "next/font/google";
+import { Lexend } from "next/font/google";
 
-export const outfit = Outfit({
+export const lexend = Lexend({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-export const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-lexend",
 });

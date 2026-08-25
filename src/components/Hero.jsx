@@ -10,9 +10,11 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[calc(100vh-80px)] overflow-hidden bg-white px-10 pt-20"
+      className="relative flex min-h-[calc(100vh-80px)] w-full items-center justify-center overflow-hidden bg-white px-10 pb-40 pt-20"
     >
-      <div className="mx-auto grid max-w-screen-2xl grid-cols-1 items-center gap-12 lg:grid-cols-2">
+
+
+      <div className="relative z-10 mx-auto w-full max-w-screen-2xl grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
         {/* Left Content */}
         <motion.div
           className="relative z-10"
@@ -21,13 +23,13 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
           <p className="mb-4 text-2xl font-semibold text-slate-900">
-            Hi, I'm 👋
+            Hi, I'm
           </p>
 
           <h1 className="text-6xl font-extrabold leading-tight text-slate-950 md:text-7xl">
             Stefanus
-            <span className="block bg-gradient-to-r from-violet-500 to-blue-500 bg-clip-text text-transparent">
-              Marcellino.
+            <span className="block bg-gradient-to-r from-amber-500 to-orange-600 bg-clip-text text-transparent">
+              Marcellino
             </span>
           </h1>
 
@@ -46,7 +48,7 @@ export default function Hero() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               href="#contact"
-              className="flex items-center gap-3 rounded-xl bg-blue-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-500/25 transition hover:bg-blue-700"
+              className="flex items-center gap-3 rounded-xl bg-orange-600 px-7 py-4 font-semibold text-white shadow-lg shadow-orange-500/25 transition hover:bg-orange-700"
             >
               Let&apos;s Connect
               <FiArrowRight />
@@ -67,7 +69,7 @@ export default function Hero() {
             <motion.a
               whileHover={{ y: -5 }}
               href="#"
-              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-blue-600"
+              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-orange-600"
             >
               <FiGithub />
             </motion.a>
@@ -75,7 +77,7 @@ export default function Hero() {
             <motion.a
               whileHover={{ y: -5 }}
               href="#"
-              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-blue-600"
+              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-orange-600"
             >
               <FiLinkedin />
             </motion.a>
@@ -83,7 +85,7 @@ export default function Hero() {
             <motion.a
               whileHover={{ y: -5 }}
               href="#"
-              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-blue-600"
+              className="rounded-xl border border-slate-200 bg-white p-4 text-xl text-slate-800 shadow-sm transition hover:text-orange-600"
             >
               <FiMail />
             </motion.a>
@@ -98,7 +100,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.2 }}
         >
           <motion.div
-            className="absolute h-[520px] w-[520px] rounded-full bg-gradient-to-br from-blue-200 via-violet-200 to-pink-100 blur-sm"
+            className="absolute h-[520px] w-[520px] rounded-full bg-gradient-to-br from-orange-200 via-amber-200 to-yellow-100 blur-sm"
             animate={{ scale: [1, 1.05, 1] }}
             transition={{
               duration: 5,
@@ -107,7 +109,7 @@ export default function Hero() {
             }}
           />
 
-          <div className="absolute h-[390px] w-[390px] rounded-full bg-blue-300/50" />
+          <div className="absolute h-[390px] w-[390px] rounded-full bg-orange-300/50" />
 
           <motion.div
             animate={{ y: [0, -12, 0] }}
@@ -144,7 +146,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -14, 0] }}
             transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute left-28 bottom-24 rounded-2xl border border-slate-200 bg-white/90 px-6 py-5 text-4xl font-bold text-blue-600 shadow-xl"
+            className="absolute left-28 bottom-24 rounded-2xl border border-slate-200 bg-white/90 px-6 py-5 text-4xl font-bold text-orange-600 shadow-xl"
           >
             {"</>"}
           </motion.div>
@@ -159,7 +161,7 @@ export default function Hero() {
             }}
           >
             <Image
-              src="/Profile.png"
+              src="/Photo.png"
               alt="Stefanus Marcellino"
               width={420}
               height={520}
@@ -169,8 +171,6 @@ export default function Hero() {
           </motion.div>
         </motion.div>
       </div>
-
-      <div className="absolute bottom-0 left-0 h-28 w-full rounded-t-[50%] bg-slate-50" />
     </section>
   );
 } 

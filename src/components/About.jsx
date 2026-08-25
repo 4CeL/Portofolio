@@ -8,17 +8,17 @@ export default function About() {
     {
       title: "Frontend & UI",
       description: "Crafting beautiful and responsive user interfaces with React and Next.js.",
-      icon: <FiCode className="text-3xl text-blue-500" />,
+      icon: <FiCode className="text-3xl text-orange-500" />,
     },
     {
       title: "Backend Systems",
       description: "Building robust RESTful APIs and scalable backend architecture using Python and Flask.",
-      icon: <FiServer className="text-3xl text-violet-500" />,
+      icon: <FiServer className="text-3xl text-red-500" />,
     },
     {
       title: "Database Management",
       description: "Designing efficient database schemas and optimizing queries with MySQL.",
-      icon: <FiDatabase className="text-3xl text-pink-500" />,
+      icon: <FiDatabase className="text-3xl text-amber-500" />,
     },
   ];
 
@@ -33,7 +33,7 @@ export default function About() {
           className="mb-16 text-center"
         >
           <h2 className="text-4xl font-extrabold text-slate-950 md:text-5xl">
-            About <span className="bg-gradient-to-r from-violet-500 to-blue-500 bg-clip-text text-transparent">Me</span>
+            About <span className="bg-gradient-to-r from-amber-500 to-orange-600 bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-500">
             A passionate Computer Science student and Backend Developer dedicated to building impactful software solutions.
@@ -49,11 +49,6 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="flex flex-col gap-6"
           >
-            <h3 className="text-3xl font-bold text-slate-800">
-              Transforming Ideas into <br className="hidden md:block" />
-              <span className="text-blue-600">Digital Reality.</span>
-            </h3>
-            
             <p className="text-lg leading-relaxed text-slate-600">
               I am currently pursuing a degree in Computer Science, where I have developed a strong foundation in software engineering principles, algorithms, and system design. My main focus is on backend development, where I love architecting robust databases and creating seamless API integrations.
             </p>
@@ -84,11 +79,11 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.6, delay: index * 0.2 }}
-                className={`group rounded-3xl bg-white p-8 shadow-sm transition hover:shadow-xl ${
+                className={`group rounded-3xl border border-slate-100 bg-white p-8 shadow-sm transition hover:border-orange-100 hover:shadow-xl ${
                   index === 2 ? "sm:col-span-2 lg:col-span-1 xl:col-span-2" : ""
                 }`}
               >
-                <div className="mb-6 inline-flex rounded-2xl bg-slate-50 p-4 transition-colors group-hover:bg-blue-50">
+                <div className="mb-6 inline-flex rounded-2xl bg-slate-50 p-4 transition-colors group-hover:bg-orange-50">
                   {card.icon}
                 </div>
                 <h4 className="mb-3 text-xl font-bold text-slate-800">{card.title}</h4>
