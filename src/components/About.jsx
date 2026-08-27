@@ -25,7 +25,6 @@ export default function About() {
 
   return (
     <section id="about" className="relative py-24 px-10 bg-slate-50/20 dark:bg-slate-900/10 border-y border-slate-200/50 dark:border-slate-800/50 transition-colors duration-300">
-
       <div className="relative z-10 mx-auto max-w-screen-2xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -38,7 +37,7 @@ export default function About() {
             About <span className="bg-gradient-to-r from-amber-500 to-orange-600 bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-500 dark:text-slate-400">
-            A passionate Computer Science student and Backend Developer dedicated to building impactful software solutions.
+            A Computer Science student and Backend Developer Intern who love to build things with code.
           </p>
         </motion.div>
 

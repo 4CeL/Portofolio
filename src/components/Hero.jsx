@@ -2,16 +2,16 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
-import { FaReact, FaPython } from "react-icons/fa";
-import { SiFlask, SiMysql } from "react-icons/si";
+import { FiArrowRight, FiGithub, FiLinkedin, FiMail, FiCode } from "react-icons/fi";
+import { FaReact, FaPython, FaGitAlt } from "react-icons/fa";
+import { SiMysql } from "react-icons/si";
 
 
 export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[calc(100vh-80px)] w-full items-center justify-center px-10 pb-40 pt-20 transition-colors duration-300"
+      className="relative flex min-h-[calc(100vh-80px)] w-full items-center justify-center overflow-hidden bg-transparent px-10 pb-40 pt-20 transition-colors duration-300"
     >
 
 
@@ -35,7 +35,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-5 text-xl font-semibold text-slate-700 dark:text-slate-300">
-            Backend Developer & Computer Science Student
+            Backend Developer Intern & Computer Science Student
           </p>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-slate-500 dark:text-slate-400">
@@ -121,9 +121,9 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, 12, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute right-24 top-20 rounded-2xl border border-slate-200 bg-white/90 px-6 py-5 text-3xl text-slate-800 shadow-xl dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-200"
+            className="absolute right-24 top-20 rounded-2xl border border-slate-200 bg-white/90 p-5 text-4xl text-red-500 shadow-xl dark:border-slate-700 dark:bg-slate-900/90"
           >
-            <SiFlask />
+            <FaGitAlt />
           </motion.div>
 
           <motion.div
@@ -145,9 +145,9 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -14, 0] }}
             transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-24 left-28 rounded-2xl border border-slate-200 bg-white/90 px-6 py-5 text-4xl font-bold text-orange-600 shadow-xl dark:border-slate-700 dark:bg-slate-900/90"
+            className="absolute bottom-24 left-28 rounded-2xl border border-slate-200 bg-white/90 p-5 text-4xl text-orange-600 shadow-xl dark:border-slate-700 dark:bg-slate-900/90"
           >
-            {"</>"}
+            <FiCode />
           </motion.div>
 
           <motion.div

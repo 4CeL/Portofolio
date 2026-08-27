@@ -5,11 +5,11 @@ import { FaReact, FaPython, FaNodeJs, FaDocker, FaDatabase, FaGitAlt } from "rea
 import { FiUsers, FiMessageCircle, FiTarget, FiClock, FiCheckCircle } from "react-icons/fi";
 
 const hardSkills = [
-  { name: "React", level: 90, icon: <FaReact className="text-2xl text-cyan-400" /> },
-  { name: "Next.js", level: 85, icon: <FaReact className="text-2xl text-slate-800 dark:text-slate-200" /> },
-  { name: "Python", level: 80, icon: <FaPython className="text-2xl text-blue-500" /> },
+  { name: "React", level: 70, icon: <FaReact className="text-2xl text-cyan-400" /> },
+  { name: "Next.js", level: 70, icon: <FaReact className="text-2xl text-slate-800 dark:text-slate-200" /> },
+  { name: "Python", level: 90, icon: <FaPython className="text-2xl text-blue-500" /> },
   { name: "Node.js", level: 75, icon: <FaNodeJs className="text-2xl text-green-500" /> },
-  { name: "MySQL", level: 85, icon: <FaDatabase className="text-2xl text-orange-500" /> },
+  { name: "MySQL", level: 95, icon: <FaDatabase className="text-2xl text-orange-500" /> },
   { name: "Docker", level: 60, icon: <FaDocker className="text-2xl text-blue-600" /> },
   { name: "Git", level: 90, icon: <FaGitAlt className="text-2xl text-orange-600" /> },
 ];
@@ -24,7 +24,7 @@ const softSkills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="relative px-10 py-24 transition-colors duration-300">
+    <section id="skills" className="relative overflow-hidden bg-transparent px-10 py-24 transition-colors duration-300">
       <div className="relative z-10 mx-auto max-w-screen-xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

@@ -33,8 +33,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="relative px-10 py-24 transition-colors duration-300">
-
+    <section id="contact" className="relative overflow-hidden bg-slate-50/20 px-10 py-24 transition-colors duration-300 dark:bg-slate-900/10 border-t border-slate-200/50 dark:border-slate-800/50">
       <div className="relative z-10 mx-auto max-w-screen-xl">
         
         {/* Header */}
