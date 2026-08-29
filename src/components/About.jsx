@@ -65,7 +65,7 @@ export default function About() {
               </div>
               <div className="w-px bg-slate-200 dark:bg-slate-700"></div>
               <div>
-                <p className="text-4xl font-extrabold text-slate-900 dark:text-white">10+</p>
+                <p className="text-4xl font-extrabold text-slate-900 dark:text-white">5+</p>
                 <p className="mt-1 font-medium text-slate-500 dark:text-slate-400">Projects Completed</p>
               </div>
             </div>
