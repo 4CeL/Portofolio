@@ -37,7 +37,7 @@ export const projects = [
   {
     slug: "smarthub",
     title: "Smart Hub",
-    subtitle: "Intelligent messaging powered by machine learning.",
+    subtitle: "A central control panel for all ",
     thumbnail: Ubidots,
     overview: "A real-time messaging platform that incorporates AI to help users draft messages, translate languages on the fly, and summarize long conversations.",
     problem: "In global teams, language barriers and information overload in chat channels reduce productivity.",

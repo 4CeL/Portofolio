@@ -16,31 +16,31 @@ export default function Experience() {
         role: "General Manager of 1st Commision",
         organization: "HIMTI (Himpunan Mahasiswa Teknik Informatika)",
         year: "2025 - 2026",
-        description: "Leading a team of 50+ students to organize tech events, workshops, and hackathons.",
+        description: "- Successfully led a team of 100+ members accross 2 divisions to organize tech events, workshops, and suplementary classes\n\n- Successfully execute commision's program events such as seminar, workshop, supplementary classes, and many more",
         icon: <FiUsers className="text-xl text-orange-500" />,
       },
       {
         id: 2,
-        role: "Event Coordinator",
-        organization: "Tech Symposium 2023",
-        year: "2022 - 2023",
-        description: "Organized a national tech symposium with over 500 attendees and 10+ speakers.",
+        role: "Director & Technical Coordinator of HILET 2025",
+        organization: "HIMTI (Himpunan Mahasiswa Teknik Informatika)",
+        year: "2025",
+        description: "- Managed the organizing committee through all stages of event and was responsible for the on-site direction of the program on the main day.\n\n- Oversee all technical requirements for the program, ensuring all equipment was prepared and ran smoothly during the live event.",
         icon: <FiUsers className="text-xl text-orange-500" />,
       },
       {
         id: 3,
-        role: "Event Coordinator",
-        organization: "Tech Symposium 2023",
-        year: "2022 - 2023",
-        description: "Organized a national tech symposium with over 500 attendees and 10+ speakers.",
+        role: "Director & Event Vice Coordinator of SESVENT 2024",
+        organization: "HIMTI (Himpunan Mahasiswa Teknik Informatika)",
+        year: "2024",
+        description: "- Managed the organizing committee through all stages of event and was responsible for the on-site direction of the program on the main day.\n\n- Assisting the Event Coordinator with the supervision of the event division, ensuring all team tasks were completed on schedule.",
         icon: <FiUsers className="text-xl text-orange-500" />,
       },
       {
         id: 4,
-        role: "Event Coordinator",
-        organization: "Tech Symposium 2023",
-        year: "2022 - 2023",
-        description: "Organized a national tech symposium with over 500 attendees and 10+ speakers.",
+        role: "Director of TECHNO 2024",
+        organization: "HIMTI (Himpunan Mahasiswa Teknik Informatika)",
+        year: "2024",
+        description: "- Leading the entire event and ensuring all aspect ran smoothly and effectively and coordinating multiple divisions, overseeing planning and execution, and resolving real-time challenges during the event",
         icon: <FiUsers className="text-xl text-orange-500" />,
       }
     ],
@@ -99,7 +99,7 @@ export default function Experience() {
         </div>
 
         {/* Content */}
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab}
@@ -132,7 +132,7 @@ export default function Experience() {
                   <h4 className="mb-4 text-base font-semibold text-slate-500 dark:text-slate-400">
                     {item.organization}
                   </h4>
-                  <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300 whitespace-pre-line">
                     {item.description}
                   </p>
                 </motion.div>

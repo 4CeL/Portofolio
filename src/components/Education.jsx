@@ -141,7 +141,7 @@ export default function Education() {
       id: 2,
       degree: "Bachelor of Computer Science",
       institution: "Universitas Bina Nusantara (BINUS)",
-      year: "2022 - Present",
+      year: "2023 - Present",
       description: [
         "Focusing on database technology, data science and data analytics",
         "Committee of HIMTI (Himpunan Mahasiswa Teknik Informatika)"
