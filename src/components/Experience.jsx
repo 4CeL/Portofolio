@@ -47,10 +47,10 @@ export default function Experience() {
     Competitions: [
       {
         id: 5,
-        role: "1st Place Winner",
-        organization: "National Hackathon 2024",
-        year: "2024",
-        description: "Developed an AI-powered educational app within 48 hours, winning the grand prize.",
+        role: "Top 40 Finalist",
+        organization: "Samsung Innovation Campus",
+        year: "2024 - 2025",
+        description: "Finalist in the Samsung Innovation Campus challenge, selected from a competitive pool of applicants for advanced AI training and project development.",
         icon: <FiAward className="text-xl text-amber-500" />,
       }
     ]
