@@ -101,7 +101,7 @@ export default function Projects() {
             <motion.div 
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              className="flex flex-col items-center gap-6 rounded-3|e border border-slate-200 bg-white/90 p-10 shadow-2xl backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/90"
+              className="flex flex-col items-center gap-6 rounded-3xl border border-slate-200 bg-white/90 p-10 shadow-2xl backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/90"
             >
               <div className="h-16 w-16 animate-spin rounded-full border-4 border-slate-200 border-t-orange-500 dark:border-slate-700 dark:border-t-orange-500" />
               <p className="text-xl font-bold text-slate-700 dark:text-slate-300">

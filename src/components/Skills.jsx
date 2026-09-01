@@ -3,12 +3,13 @@
 import { motion } from "framer-motion";
 import { FaReact, FaPython, FaNodeJs, FaDocker, FaDatabase, FaGitAlt } from "react-icons/fa";
 import { FiUsers, FiMessageCircle, FiTarget, FiClock, FiCheckCircle } from "react-icons/fi";
+import { SiN8N } from "react-icons/si";
 
 const hardSkills = [
   { name: "React", level: 70, icon: <FaReact className="text-2xl text-cyan-400" /> },
   { name: "Next.js", level: 70, icon: <FaReact className="text-2xl text-slate-800 dark:text-slate-200" /> },
   { name: "Python", level: 90, icon: <FaPython className="text-2xl text-blue-500" /> },
-  { name: "Node.js", level: 75, icon: <FaNodeJs className="text-2xl text-green-500" /> },
+  { name: "N8N", level: 80, icon: <SiN8N className="text-2xl text-red-500" /> },
   { name: "MySQL", level: 95, icon: <FaDatabase className="text-2xl text-orange-500" /> },
   { name: "Docker", level: 60, icon: <FaDocker className="text-2xl text-blue-600" /> },
   { name: "Git", level: 90, icon: <FaGitAlt className="text-2xl text-orange-600" /> },
