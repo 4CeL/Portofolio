@@ -1,10 +1,13 @@
-import { FaReact, FaYoutube, FaNodeJs, FaPython, FaAws, FaDocker, FaMicrochip } from "react-icons/fa";
+import { FaReact, FaYoutube, FaNodeJs, FaPython, FaAws, FaDocker, FaMicrochip} from "react-icons/fa";
 import { SiNextdotjs, SiElectron, SiFramer, SiN8N, SiTailwindcss, SiJavascript, SiTypescript, SiPostgresql, SiMongodb, SiStreamlit, MdSensors} from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import Ubidots from "@/assets/Ubidots.png";
 import Portofolio from "@/assets/Portofolio.png";
 import Willify from "@/assets/Willify.png";
 import Smarthub from "@/assets/Smarthub.png";
+import Tableu from "@/assets/Tableu Visualitation.jpg";
+import Purifier from "@/assets/AirPurifier.png";
+import Graph from "@/assets/Graph.png"
 
 // Notes : Tambahin Tag seperti "AI / ML", "IoT", "Web Development", "Mobile Development", "Desktop Development" pada setiap card project
 
@@ -13,20 +16,19 @@ export const projects = [
     slug: "air-purifier",
     title: "Portable Automatic Air Purifier",
     subtitle: "IoT Based Portable Air Purifier using Ubidots and Streamlit Platform for Real-time Monitoring.",
-    thumbnail: Ubidots,
+    thumbnail: Purifier,
     overview:"This project is an AI-based and IoT-based Portable Automatic Air Purifier was created with my team for the Samsung Innovation Campus competition, where my role focused on the IoT and database components. The device uses sensors to send real-time data to the Ubidots IoT platform for live monitoring, while historical data is stored in a MongoDB database for long-term analysis. All data is visualized on an interactive Streamlit web dashboard, enabling users to monitor air quality.",
     problem: "Traditional air purifiers often suffer from slow response times and limited functionality, leading to high energy consumption and poor user experience.",
     solution: "By leveraging ESP32 Microcontroller for device control and MongoDB for data storage, we optimized the air purifier's performance and enabled real-time monitoring.",
     features: [
       "Real-time Air Quality Monitoring",
-      "Dynamic Fan Speed Control",
       "Historical Data Analysis",
       "Automatic Operation Mode"
     ],
     howItWorks: [
       { step: 1, title: "Data Collection", desc: "The ESP32 Microcontroller collects real-time data from various sensors." },
       { step: 2, title: "Data Storage", desc: "Data is sent to the Ubidots IoT platform for live monitoring and MongoDB for long-term analysis." },
-      { step: 3, title: "Visualization", desc: "The Streamlit web dashboard visualizes the data and enables remote control of the device." }
+      { step: 3, title: "Visualization", desc: "The Streamlit web dashboard visualizes the data"}
     ],
     contribution: "In this project, I was responsible for the IoT and backend development, where I designed the ESP32 Microcontroller programming, integrated the Ubidots IoT platform, and implemented the MongoDB database for data storage.",
     challenges: "Ensuring seamless real-time data flow between the ESP32 Microcontroller, Ubidots IoT platform, and MongoDB database while maintaining data integrity and security was a major hurdle. We implemented a Redis caching layer to handle the spike in read requests without crashing the database.",
@@ -49,7 +51,7 @@ export const projects = [
     solution:"SmartHub provides a centralized workspace that combines livestream scheduling, song and chord data, AI-powered teaching material generation, and automated content workflows. By connecting external services through APIs and n8n automation, repetitive processes can be streamlined while keeping related information within one platform.",
     features: [
       "Livestream scheduling and management",
-      "Song and chord library",
+      "Song and chord link library",
       "AI-powered teaching material generation",
       "Automated content and asset workflow",
       "n8n workflow automation",
@@ -137,8 +139,6 @@ export const projects = [
       { name: "Next.js", icon: SiNextdotjs },
       { name: "React", icon: FaReact },
       { name: "Tailwind CSS", icon: SiTailwindcss },
-      { name: "Framer Motion", icon: SiFramer },
-      { name: "JavaScript", icon: SiJavascript }
     ],
 
     demoLink: "#",
@@ -149,29 +149,37 @@ export const projects = [
   {
     slug: "netflix-analysis",
     title: "Netflix Data Analysis",
-    subtitle: "A central control panel for all your smart devices.",
-    thumbnail: Ubidots,
-    overview: "This IoT Hub connects and manages various smart home devices from different manufacturers, providing a unified interface for automation and monitoring.",
-    problem: "Users with multiple smart devices often have to juggle different apps to control them, leading to a fragmented user experience.",
-    solution: "Developed a centralized hub using Node.js and WebSockets that communicates with different IoT protocols (Zigbee, Z-Wave, Wi-Fi) and exposes them through a single React-based dashboard.",
-    features: [
-      "Cross-protocol device integration",
-      "Customizable automation rules",
-      "Real-time energy consumption monitoring",
-      "Voice assistant integration"
+    subtitle: "Analyzing Netflix Data with Python and Tableau.",
+    thumbnail: Tableu,
+    overview: "This project presents an in-depth analysis of the Netflix content catalog, starting with the pre-processing of raw data using Python to ensure data cleanliness and consistency. Subsequently, the cleaned data is visualized using Tableau to uncover various insights, such as content growth trends, the distribution of dominant genres, and the global mapping of film and TV show production.",
+    problem: "Netflix's large content catalog contains various attributes such as release dates, genres, countries, and content types. Without proper analysis and visualization, it can be difficult to identify meaningful trends and understand how Netflix's content has evolved over time.",
+    solution: "Cleaned and analyzed the Netflix dataset using Python in Google Colab, then transformed the findings into interactive Tableau visualizations to explore content growth, genre distribution, production countries, and the relationship between movies and TV shows.",
+    features: [ 
+      "Data cleaning and preprocessing with Python", 
+      "Exploratory data analysis", 
+      "Content growth trend analysis", 
+      "Genre and content type distribution", 
+      "Global production country analysis", 
+      "Interactive Tableau dashboard" 
     ],
-    howItWorks: [
-      { step: 1, title: "Discover", desc: "The hub automatically scans the local network for compatible smart devices." },
-      { step: 2, title: "Connect", desc: "Devices are paired securely and assigned to virtual rooms." },
-      { step: 3, title: "Automate", desc: "Users create custom 'if this then that' routines." }
+    howItWorks: [ 
+      { step: 1, 
+        title: "Prepare", 
+        desc: "Imported and cleaned the raw Netflix dataset using Python in Google Colab, including handling missing values and preparing data for analysis." 
+      }, 
+      { step: 2, 
+        title: "Analyze", 
+        desc: "Performed exploratory data analysis to identify trends in content types, release years, genres, ratings, and production countries." 
+      }, 
+      { step: 3, 
+        title: "Visualize", 
+        desc: "Built interactive Tableau visualizations and dashboards to present the analysis and make key insights easier to understand." 
+      } 
     ],
-    contribution: "I built the frontend dashboard using React and Tailwind CSS, focusing on an intuitive drag-and-drop interface for creating automation rules.",
-    challenges: "Ensuring real-time status updates across dozens of devices simultaneously was challenging. I optimized the WebSocket state management to batch updates and prevent UI freezing.",
+    contribution: "I performed the complete data analysis workflow, from data cleaning and exploratory analysis in Python",
+    challenges: "One of the main challenges was handling incomplete and inconsistent data, particularly missing values across multiple attributes. The dataset also contained complex categorical information such as multiple genres and production countries, which required careful preprocessing before visualization.",
     stack: [
-      { name: "React", icon: FaReact },
-      { name: "Node.js", icon: FaNodeJs },
-      { name: "Tailwind CSS", icon: SiTailwindcss },
-      { name: "TypeScript", icon: SiTypescript }
+      { name: "Python", icon: FaPython }
     ],
     demoLink: "#",
     githubLink: "#"
@@ -179,29 +187,38 @@ export const projects = [
   {
     slug: "flood-analysis",
     title: "Flood Analysis",
-    subtitle: "Your daily companion for fitness and nutrition.",
-    thumbnail: Ubidots,
-    overview: "A comprehensive health tracking application that logs workouts, monitors dietary intake, and provides actionable insights based on user goals.",
-    problem: "Many health apps either focus solely on fitness or solely on nutrition, requiring users to manage multiple apps to get a holistic view of their health.",
-    solution: "Created an all-in-one platform that seamlessly integrates diet tracking with workout logging, using machine learning to suggest personalized meal plans.",
-    features: [
-      "Calorie and macro tracking",
-      "Custom workout plan generation",
-      "Integration with Apple Health and Google Fit",
-      "Progress visualization charts"
+    subtitle: "Analyzing flood in Indonesia using Tableau.",
+    thumbnail: Graph,
+    overview: "For a Big Data Processing group project, me and my group developed a predictive flood analysis model using a large-scale environmental dataset from kaggle. We implemented and compared two machine learning algorithms, Random Forest and Logistic Regression, to accurately forecast flood occurrences and identify the most significant contributing factors.",
+    problem: "Jakarta is highly vulnerable to flooding due to factors such as rainfall, water levels, and geographical conditions. Understanding historical patterns and identifying factors associated with flood events can help provide better insights for monitoring and prediction.",
+    solution: "Analyzed historical flood-related data using Python and developed multiple machine learning models to evaluate both numerical flood levels and flood occurrence. Linear Regression was used to analyze continuous flood levels, while Logistic Regression and Random Forest were applied to classify flood conditions and compare predictive performance.",
+    features: [ 
+      "Flood data preprocessing and cleaning", 
+      "Exploratory data analysis", 
+      "Flood level trend analysis", 
+      "Linear Regression modeling", 
+      "Logistic Regression classification", 
+      "Random Forest classification", 
+      "Model performance comparison" 
     ],
-    howItWorks: [
-      { step: 1, title: "Set Goals", desc: "Users input their body metrics and fitness objectives." },
-      { step: 2, title: "Log Activity", desc: "Daily meals and exercises are logged via search or barcode scanning." },
-      { step: 3, title: "Analyze", desc: "The app generates weekly reports and adjusts recommendations." }
+    howItWorks: [ 
+      { step: 1, 
+        title: "Prepare", 
+        desc: "Collected, cleaned, and prepared historical flood-related data using Python in Google Colab." 
+      }, 
+      { step: 2, 
+        title: "Analyze", 
+        desc: "Performed exploratory data analysis to identify patterns, trends, and relationships between variables related to flooding." 
+      }, 
+      { step: 3, 
+        title: "Predict", 
+        desc: "Built and evaluated Linear Regression, Logistic Regression, and Random Forest models to analyze and predict flood conditions." 
+      } 
     ],
-    contribution: "I designed the PostgreSQL database schema and developed the REST API to handle the complex relational data of foods, workouts, and user logs.",
-    challenges: "Searching through a massive database of food items quickly was a bottleneck. I implemented a search index using PostgreSQL full-text search to reduce query times to under 50ms.",
+    contribution: "I performed the complete data analysis and machine learning workflow, including data preprocessing, exploratory analysis, model development, evaluation, and interpretation using Python in Google Colab.",
+    challenges: "One of the main challenges was determining which variables were most relevant for predicting flood conditions and comparing different machine learning approaches. Each model also required different evaluation methods depending on whether the target represented a continuous flood level or a categorical flood condition.",
     stack: [
-      { name: "Next.js", icon: SiNextdotjs },
-      { name: "PostgreSQL", icon: SiPostgresql },
-      { name: "Python", icon: FaPython },
-      { name: "Tailwind CSS", icon: SiTailwindcss }
+      { name: "Python", icon: FaPython }
     ],
     demoLink: "#",
     githubLink: "#"
@@ -211,22 +228,33 @@ export const projects = [
     title: "Willify",
     subtitle: "Secure and seamless asset management.",
     thumbnail: Willify,
-    overview: "A secure digital wallet application that allows users to manage both traditional fiat currencies and various cryptocurrencies in a single unified portfolio.",
+    overview: "Willify is a responsive web application I developed as an individual project for my Human-Computer Interaction class, designed to provide an interface for discovering music and viewing lyrics. I managed the entire project lifecycle, from initial UI/UX design to front-end development.",
     problem: "Managing traditional banking and crypto assets usually requires separate applications, making it difficult to track total net worth and transfer funds between the two ecosystems.",
     solution: "Built a secure, unified wallet that interfaces with both traditional banking APIs (Plaid) and blockchain networks for real-time asset management and swaps.",
-    features: [
-      "Unified portfolio dashboard",
-      "Instant fiat-to-crypto swaps",
-      "Biometric authentication",
-      "Automated tax reporting generation"
+    features: [ 
+      "Flood data preprocessing and cleaning", 
+      "Exploratory data analysis", 
+      "Flood level trend analysis", 
+      "Linear Regression modeling", 
+      "Logistic Regression classification", 
+      "Random Forest classification", 
+      "Model performance comparison" ],
+    howItWorks: [ 
+      { step: 1, 
+        title: "Prepare", 
+        desc: "Collected, cleaned, and prepared historical flood-related data using Python in Google Colab." 
+      }, 
+      { step: 2, 
+        title: "Analyze", 
+        desc: "Performed exploratory data analysis to identify patterns, trends, and relationships between variables related to flooding." 
+      }, 
+      { step: 3, 
+        title: "Predict", 
+        desc: "Built and evaluated Linear Regression, Logistic Regression, and Random Forest models to analyze and predict flood conditions." 
+      } 
     ],
-    howItWorks: [
-      { step: 1, title: "Link", desc: "Users link their bank accounts and crypto wallets securely." },
-      { step: 2, title: "Manage", desc: "View all balances and historical performance on one screen." },
-      { step: 3, title: "Transact", desc: "Send, receive, or swap assets with a few taps." }
-    ],
-    contribution: "I was responsible for implementing the secure authentication flow and integrating the blockchain APIs to fetch real-time wallet balances.",
-    challenges: "Handling the high volatility of crypto prices required highly responsive UI updates. I utilized WebSockets for live price feeds and implemented strict data validation to prevent transaction errors during rapid price swings.",
+    contribution: "I performed the complete data analysis and machine learning workflow, including data preprocessing, exploratory analysis, model development, evaluation, and interpretation using Python in Google Colab.", 
+    challenges: "One of the main challenges was determining which variables were most relevant for predicting flood conditions and comparing different machine learning approaches. Each model also required different evaluation methods depending on whether the target represented a continuous flood level or a categorical flood condition.",
     stack: [
       { name: "React", icon: FaReact },
       { name: "Node.js", icon: FaNodeJs },
